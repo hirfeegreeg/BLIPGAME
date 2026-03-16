@@ -1,0 +1,19 @@
+{
+  "name": "BLIP HUNT",
+  "short_name": "BLIP HUNT",
+  "description": "Viral pass-and-play hot/cold hunting game",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080818",
+  "theme_color": "#080818",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='80' fill='%23080818'/><circle cx='256' cy='256' r='120' fill='none' stroke='%2300f5ff' stroke-width='12'/><circle cx='256' cy='256' r='80' fill='none' stroke='%2300f5ff' stroke-width='8' opacity='0.7'/><circle cx='256' cy='256' r='40' fill='none' stroke='%2300f5ff' stroke-width='6' opacity='0.5'/><circle cx='256' cy='256' r='12' fill='%2300f5ff'/><line x1='256' y1='136' x2='256' y2='256' stroke='%2300f5ff' stroke-width='4' stroke-linecap='round'/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["games", "entertainment"]
+}
